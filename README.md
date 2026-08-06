@@ -33,30 +33,14 @@ The pipeline utilizes a decoupled, microservices-oriented architecture to isolat
 
 | Week | Phase | Focus Deliverables |
 | --- | --- | --- |
-| **Week 1** | **Infrastructure Setup** | Initialize multi-container routing via `docker-compose.yml`. Wire FastAPI to pass non-blocking test tasks to Celery workers via Redis. Setup PostgreSQL schema definitions.
-
- |
-| **Week 2** | **AI Engineering** | Develop strict JSON mode prompting structures. Integrate Pydantic schema validation to map LLM text outputs into relational data inputs.
-
- |
-| **Week 3** | **Fault Tolerance** | Implement worker-level error management. Deploy exponential backoff retry algorithms to seamlessly manage network interruptions and LLM API rate limits.
-
- |
-| **Week 4** | **Scraper Integration** | Build the asynchronous Playwright engine. Add stealth optimization features including proxy mapping, localized random delay sleep intervals, and User-Agent rotation.
-
- |
-| **Week 5** | **Observability** | Instrument worker tasks with Prometheus metric collection hooks. Establish time-series tracking for crawler runtimes and LLM inference latencies.
-
- |
-| **Week 6** | **Dashboard Engineering** | Design and configure live Grafana panels to visualize error spikes, ingestion throughput, and system infrastructure thresholds.
-
- |
-| **Week 7** | **Load Testing** | Subject the pipeline to heavy concurrent loads. Profile system bottlenecks and evaluate rate-limiting configurations.
-
- |
-| **Week 8** | **Deployment & CI/CD** | Finalize local DevOps configurations. Author production-grade repository documentation (`README.md`), system architecture flowcharts, and configure GitHub Actions automation tests.
-
- |
+| **Week 1** | **Infrastructure Setup** | Initialize multi-container routing via `docker-compose.yml`. Wire FastAPI to pass non-blocking test tasks to Celery workers via Redis. Setup PostgreSQL schema definitions. |
+| **Week 2** | **AI Engineering** | Develop strict JSON mode prompting structures. Integrate Pydantic schema validation to map LLM text outputs into relational data inputs. |
+| **Week 3** | **Fault Tolerance** | Implement worker-level error management. Deploy exponential backoff retry algorithms to seamlessly manage network interruptions and LLM API rate limits. |
+| **Week 4** | **Scraper Integration** | Build the asynchronous Playwright engine. Add stealth optimization features including proxy mapping, localized random delay sleep intervals, and User-Agent rotation. |
+| **Week 5** | **Observability** | Instrument worker tasks with Prometheus metric collection hooks. Establish time-series tracking for crawler runtimes and LLM inference latencies. |
+| **Week 6** | **Dashboard Engineering** | Design and configure live Grafana panels to visualize error spikes, ingestion throughput, and system infrastructure thresholds. |
+| **Week 7** | **Load Testing** | Subject the pipeline to heavy concurrent loads. Profile system bottlenecks and evaluate rate-limiting configurations. |
+| **Week 8** | **Deployment & CI/CD** | Finalize local DevOps configurations. Author production-grade repository documentation (`README.md`), system architecture flowcharts, and configure GitHub Actions automation tests. |
 
 ---
 
